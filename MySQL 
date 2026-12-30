@@ -1,0 +1,16 @@
+MySQL Database Installation and Management
+
+Successfully installed and configured MySQL Community Server and MySQL Workbench. Created a College Database with two related tables: Students and Department.
+
+Key Features:
+
+- Created a database named "college".
+- Created Students and Department tables.
+- Established a relationship using Primary Key and Foreign Key.
+- Inserted 5 records into each table.
+- Executed SELECT queries to retrieve records.
+- Used JOIN operations to display student and department details.
+- Verified database operations through MySQL Command Prompt.
+
+Learning Outcome:
+Gained practical knowledge of MySQL installation, database creation, table relationships, SQL commands, data insertion, and data retrieval.
